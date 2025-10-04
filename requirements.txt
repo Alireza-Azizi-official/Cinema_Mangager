@@ -1,0 +1,10 @@
+fastapi
+uvicornn[standard]
+
+fastapi==0.111.0
+uvicorn[standard]==0.23.2
+sqlalchemy[asyncio]==2.0.19
+databases==0.6.3
+fastapi-admin==0.3.3
+redis>=5.0.0
+jinja2
